@@ -1,0 +1,12 @@
+Implement role based security in products API
+
+
+Implement users API with login and signup. User roles 'admin' and 'customer'
+
+Implement products API with following features,
+
+Get all products - /api/products (It should be available without login/token)
+Get a single product - /api/products/100 (It should be available without login/token)
+Create product - POST /api/products (This should be accessible to users with role 'admin')
+Update product - PUT /api/products/100 (This should be accessible to users with role 'admin')
+Delete product - DELETE /api/products/100 (This should be accessible to users with role 'admin')
